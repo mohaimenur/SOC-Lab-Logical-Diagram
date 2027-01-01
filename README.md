@@ -8,6 +8,8 @@ Network design for a cloud-hosted Security Operations Center (SOC) home lab. The
 
 ![SOC lab logical diagram](diagrams/logical-diagram.png)
 
+Built in [draw.io](https://app.diagrams.net).
+
 ## Components
 
 | Component | Location | Role |
@@ -44,18 +46,6 @@ Network design for a cloud-hosted Security Operations Center (SOC) home lab. The
 - The Windows and Ubuntu servers should hold no real data or reused credentials.
 - Access to Kibana, Fleet Server and osTicket should be limited by firewall rules to trusted IP addresses.
 - Attack tools are for use only against systems in this lab.
-
-## Repository Structure
-
-```text
-.
-├── README.md
-└── diagrams/
-    ├── logical-diagram.drawio   # Editable source
-    └── logical-diagram.png      # Exported image
-```
-
-To edit the diagram, open `diagrams/logical-diagram.drawio` in [draw.io](https://app.diagrams.net).
 
 ## Credits
 
